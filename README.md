@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@appleboy](https://github.com/appleboy) in [appleboy/ssh-action](https://github.com/appleboy/ssh-action).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # 🚀 SSH for GitHub Actions
 
 English | [繁體中文](./README.zh-tw.md) | [简体中文](./README.zh-cn.md)
